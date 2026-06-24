@@ -49,10 +49,10 @@ dist/
 build/
 output/
 exports/
+outputs_v0_2/.matplotlib_cache/
 
 # Temporary files
 tmp/
 temp/
 *.tmp
 *.bak
-
