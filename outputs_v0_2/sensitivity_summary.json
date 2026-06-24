@@ -1,0 +1,60 @@
+{
+  "project": "Unite 137",
+  "version": "v0.2",
+  "analysis": "sensitivity scan over epsilon and delta",
+  "scientific_warning": "This is a toy-model graph analysis. It does not prove physical universes, physical Mondres, or passages between worlds.",
+  "epsilon_values": [
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9
+  ],
+  "delta_values": [
+    0.02,
+    0.05,
+    0.08,
+    0.1,
+    0.15,
+    0.2
+  ],
+  "grid": {
+    "n_alpha": 101,
+    "n_alpha_G": 121,
+    "n_models": 12221,
+    "alpha_decades": [
+      -1.0,
+      1.0
+    ],
+    "alpha_G_decades": [
+      -3.0,
+      3.0
+    ]
+  },
+  "toy_indicator_widths": {
+    "A": 1.0,
+    "G": 3.0,
+    "B": 1.5
+  },
+  "n_parameter_combinations": 30,
+  "max_n_mondres": 1,
+  "max_n_mondres_case": {
+    "epsilon": 0.5,
+    "delta": 0.02,
+    "n_admissible_models": 5706,
+    "n_edges": 141268,
+    "n_mondres": 1,
+    "largest_mondre_size": 5706,
+    "mean_mondre_size": 5706.0,
+    "n_mondres_size_gt_10": 1
+  },
+  "n_fragmented_cases": 0,
+  "n_single_mondre_cases": 30,
+  "n_strict_low_admissible_cases_le_100": 0,
+  "interesting_cases_for_v0_3": [],
+  "outputs": {
+    "results_csv": "outputs_v0_2/sensitivity_results.csv",
+    "summary_json": "outputs_v0_2/sensitivity_summary.json",
+    "heatmap_png": "outputs_v0_2/sensitivity_heatmap_mondres.png"
+  }
+}

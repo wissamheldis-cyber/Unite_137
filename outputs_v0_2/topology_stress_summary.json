@@ -1,0 +1,104 @@
+{
+  "project": "Unite 137",
+  "version": "v0.2",
+  "analysis": "topology stress test",
+  "scientific_warning": "Toy-model components are not physical proof. Indicators are not physical laws.",
+  "score_definitions": {
+    "arithmetic_mean": "kappa_a=(I_a+I_s+I_p)/3",
+    "geometric_mean": "kappa_g=(I_a I_s I_p)^(1/3)",
+    "minimum": "kappa_m=min(I_a,I_s,I_p)"
+  },
+  "epsilon_values": [
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    0.95
+  ],
+  "epsilon_min_values": [
+    0.0,
+    0.2,
+    0.4,
+    0.6
+  ],
+  "delta_values": [
+    0.005,
+    0.01,
+    0.02,
+    0.05,
+    0.08,
+    0.1
+  ],
+  "distance_types": [
+    "observable",
+    "theta_log",
+    "hybrid"
+  ],
+  "theta_norm_denom": 6.324555320336759,
+  "n_parameter_combinations": 1296,
+  "baseline_case": {
+    "score_name": "arithmetic_mean",
+    "epsilon_min": 0.0,
+    "distance_type": "observable",
+    "epsilon": 0.6,
+    "delta": 0.1,
+    "n_admissible_models": 3655,
+    "n_edges": 1595558,
+    "n_mondres": 1,
+    "largest_mondre_size": 3655
+  },
+  "max_components_case": {
+    "score_name": "arithmetic_mean",
+    "epsilon_min": 0.0,
+    "distance_type": "theta_log",
+    "epsilon": 0.5,
+    "delta": 0.005,
+    "n_admissible_models": 5706,
+    "n_edges": 0,
+    "n_mondres": 5706,
+    "largest_mondre_size": 1,
+    "n_mondres_size_gt_10": 0,
+    "n_singletons": 5706
+  },
+  "n_fragmented_cases": 476,
+  "n_nontrivial_fragmented_cases_size_gt_10": 104,
+  "n_single_component_cases": 820,
+  "max_components_by_distance": {
+    "hybrid": 5499,
+    "observable": 1477,
+    "theta_log": 5706
+  },
+  "max_components_by_score": {
+    "arithmetic_mean": 5706,
+    "geometric_mean": 4969,
+    "minimum": 3111
+  },
+  "heatmap_case": {
+    "score_name": "arithmetic_mean",
+    "epsilon_min": 0.0,
+    "distance_type": "theta_log"
+  },
+  "example_multiple_mondres_case": {
+    "score_name": "arithmetic_mean",
+    "epsilon_min": 0.0,
+    "distance_type": "theta_log",
+    "epsilon": 0.5,
+    "delta": 0.05,
+    "n_admissible_models": 5706,
+    "n_edges": 14292,
+    "n_mondres": 46,
+    "largest_mondre_size": 307,
+    "mean_mondre_size": 124.04347826086956,
+    "n_mondres_size_gt_10": 44,
+    "n_singletons": 1,
+    "image": "outputs_v0_2/topology_example_multiple_mondres.png"
+  },
+  "outputs": {
+    "results_csv": "outputs_v0_2/topology_stress_results.csv",
+    "summary_json": "outputs_v0_2/topology_stress_summary.json",
+    "heatmap_components_png": "outputs_v0_2/topology_heatmap_components.png",
+    "heatmap_largest_component_png": "outputs_v0_2/topology_heatmap_largest_component.png",
+    "example_multiple_mondres_png": "outputs_v0_2/topology_example_multiple_mondres.png"
+  }
+}

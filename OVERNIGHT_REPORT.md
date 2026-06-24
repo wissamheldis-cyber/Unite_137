@@ -78,3 +78,41 @@ outputs_v0_2/
 6. Ajouter une reference mathematique academique pour composantes connexes et graphes de voisinage.
 7. Decider si les sorties `outputs_v0_2/` doivent etre versionnees dans GitHub ou regenerees localement.
 
+## Next Step — Sensitivity Analysis
+
+Fichiers ajoutes :
+
+- `notebooks_v0_2/02_sensitivity_analysis.py`
+- `outputs_v0_2/sensitivity_results.csv`
+- `outputs_v0_2/sensitivity_summary.json`
+- `outputs_v0_2/sensitivity_heatmap_mondres.png`
+- `SENSITIVITY_REPORT_v0_2.md`
+
+Seuils testes :
+
+```latex
+\varepsilon \in \{0.50,0.60,0.70,0.80,0.90\}
+```
+
+```latex
+\delta \in \{0.02,0.05,0.08,0.10,0.15,0.20\}
+```
+
+Resultat principal :
+
+| Grandeur | Valeur |
+|---|---:|
+| combinaisons testees | 30 |
+| nombre maximal de Mondres observe | 1 |
+| cas fragmentes | 0 |
+| cas a un seul Mondre | 30 |
+
+Interpretation prudente :
+
+Le modele-jouet actuel produit une region admissible connectee pour tous les seuils testes. Cela vient probablement de la continuite des indicateurs-jouets, de l'absence de zones interdites internes, et de la densite de la grille. Ce resultat ne prouve rien sur des univers physiques ; il indique seulement que la v0.2 actuelle ne produit pas d'archipel de composantes avec ces parametres.
+
+Commande de reproduction :
+
+```powershell
+& 'C:\Users\Bonjour\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe' notebooks_v0_2\02_sensitivity_analysis.py
+```
