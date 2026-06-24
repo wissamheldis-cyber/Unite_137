@@ -190,6 +190,22 @@ Il faut distinguer trois cas :
 
 Le cas le plus interessant pour explorer la topologie est le deuxieme, pas le premier.
 
+## 8 bis. Post-check de robustesse
+
+Le test de robustesse de grille documente dans `GRID_ROBUSTNESS_REPORT_v0_2.md` reclassifie le cas des 46 Mondres observe dans ce stress test.
+
+Le cas concerne etait :
+
+| Score | Distance | \(\varepsilon_{\min}\) | \(\varepsilon\) | \(\delta\) | Grille |
+|---|---|---:|---:|---:|---|
+| moyenne arithmetique | `theta_log` | 0.0 | 0.50 | 0.05 | 101x121 |
+
+Dans le stress test, ce cas avait produit 46 Mondres. Dans le test de robustesse, le meme cas recalcule avec une methode explicite par offsets de grille donne 1 seul Mondre.
+
+Conclusion de consolidation : le resultat a 46 Mondres ne doit pas etre retenu comme fragmentation robuste. Il doit etre reclasse comme **fragmentation numerique non robuste**, probablement liee au seuil \(\delta\), au pas de grille et au traitement flottant des distances au voisinage exact du seuil.
+
+Ce resultat reste utile comme alerte methodologique : la topologie observee peut changer fortement si un seuil tombe presque exactement sur une distance de voisinage de grille.
+
 ## 9. Reglages trop permissifs
 
 Sont trop permissifs :
@@ -263,4 +279,3 @@ Pour une v0.3, il faudrait introduire des contraintes plus structurees, toujours
 - tests de robustesse sur plusieurs resolutions de grille.
 
 La bonne conclusion n'est donc pas "il existe plusieurs Mondres". La bonne conclusion est : **la topologie observee depend fortement du choix de score, de distance, de seuil et de resolution**.
-

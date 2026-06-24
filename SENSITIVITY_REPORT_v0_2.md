@@ -189,3 +189,10 @@ L'analyse de sensibilite explique pourquoi le premier run donnait 1 seul Mondre 
 
 La prochaine etape utile n'est pas d'interpreter ce Mondre unique comme une conclusion physique. La prochaine etape est de tester des variantes plus discriminantes du modele-jouet : \(\delta\) plus petit, indicateurs avec contraintes plus nettes, ou fonctions \(F(\theta)\) inspirees plus directement de la litterature Adams 2008/2015.
 
+## 12. Note de consolidation finale
+
+Les analyses suivantes confirment le diagnostic de cette sensibilite initiale : le modele naturel v0.2 reste connecte avec les definitions les plus coherentes.
+
+Le stress test topologique a bien trouve des fragmentations numeriques pour certaines distances et certains seuils. Cependant, le test de robustesse de grille a montre que le cas le plus visible, celui des 46 Mondres avec `theta_log`, \(\varepsilon=0.50\) et \(\delta=0.05\), n'est pas robuste. Il disparait quand on controle explicitement le pas de grille.
+
+Conclusion consolidee : dans sa forme actuelle, la v0.2 produit principalement une region admissible connectee. Les fragmentations observees sont des effets numeriques de seuil, de distance ou de discretisation, pas des structures physiques.
